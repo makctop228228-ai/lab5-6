@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="лазовский_5.книжка">
+    <Position X="7" Y="0.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAACAAAAAQBAAQAAAAAAAAAAAABAIAAAAAAAAAA=</HashCode>
+      <FileName>книжка.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="лазовский_5.читатель">
+    <Position X="7" Y="3.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAEAAEAAAAAAAAAAAAAAAAAAAAABQAAAAAAAA=</HashCode>
+      <FileName>читатель.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="выдача" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="лазовский_5.библиотекарь">
+    <Position X="4.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAEAAAAAAAAAAAAAAAAAAIAAAAAAQAAAAAAAA=</HashCode>
+      <FileName>библиотекарь.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="выдача" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="лазовский_5.выдача">
+    <Position X="10" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAACAAAACAAAAAAAAAAAAAAAAEAAAAAAAAAAAA=</HashCode>
+      <FileName>выдача.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="книжка" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

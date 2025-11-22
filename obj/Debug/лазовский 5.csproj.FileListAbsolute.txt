@@ -1,0 +1,7 @@
+C:\Users\maksi\OneDrive\Desktop\лазовский 5\bin\Debug\лазовский 5.exe.config
+C:\Users\maksi\OneDrive\Desktop\лазовский 5\bin\Debug\лазовский 5.exe
+C:\Users\maksi\OneDrive\Desktop\лазовский 5\bin\Debug\лазовский 5.pdb
+C:\Users\maksi\OneDrive\Desktop\лазовский 5\obj\Debug\лазовский 5.csproj.AssemblyReference.cache
+C:\Users\maksi\OneDrive\Desktop\лазовский 5\obj\Debug\лазовский 5.csproj.CoreCompileInputs.cache
+C:\Users\maksi\OneDrive\Desktop\лазовский 5\obj\Debug\лазовский 5.exe
+C:\Users\maksi\OneDrive\Desktop\лазовский 5\obj\Debug\лазовский 5.pdb
